@@ -1,0 +1,34 @@
+{
+  "cv": {
+    "headline": "Desenvolvedora full stack com TypeScript, React e Node.js",
+    "summary": "Desenvolvedora full stack com foco em aplicações web de ponta a ponta, APIs REST bem testadas e entregas pequenas e frequentes, usando React, TypeScript, Node.js e PostgreSQL.",
+    "skills": ["TypeScript", "React", "Node.js", "PostgreSQL", "REST", "Docker", "Testes automatizados", "Git"],
+    "experience": [
+      {
+        "company": "Horizonte Software",
+        "role": "Desenvolvedora Pleno",
+        "start": "2022-03",
+        "end": "atual",
+        "bullets": [
+          "Construiu o painel de acompanhamento de pedidos em React e TypeScript usado pela equipe de operação.",
+          "Desenhou APIs REST em Node.js com PostgreSQL e cobertura de testes automatizados.",
+          "Empacotou os serviços com Docker para padronizar o ambiente de desenvolvimento."
+        ]
+      },
+      {
+        "company": "Atlas Logística Digital",
+        "role": "Desenvolvedora Júnior",
+        "start": "2020-02",
+        "end": "2022-02",
+        "bullets": [
+          "Manteve o sistema de rastreio de entregas em Node.js e PostgreSQL.",
+          "Escreveu testes automatizados para as rotinas de cálculo de frete."
+        ]
+      }
+    ],
+    "education": [
+      { "institution": "Universidade Federal do Sul", "degree": "Bacharelado em Sistemas de Informação", "year": "2019" }
+    ]
+  },
+  "coverLetter": "Olá,\n\nA vaga de pessoa desenvolvedora full stack combina com o que faço hoje: React e TypeScript no front-end, Node.js e PostgreSQL no back-end, em ciclos curtos de entrega. Na Horizonte Software, construí o painel de acompanhamento de pedidos e desenhei APIs REST com testes automatizados, e uso Docker para manter o ambiente padronizado.\n\nTenho cerca de 4 anos de experiência com esse conjunto e gosto de times pequenos em que revisão de código e testes fazem parte da rotina.\n\nFico à disposição para conversar.\n\nAna Souza"
+}

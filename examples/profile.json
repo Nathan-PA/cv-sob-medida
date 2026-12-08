@@ -1,0 +1,33 @@
+{
+  "name": "Ana Souza",
+  "headline": "Desenvolvedora full stack",
+  "summary": "Desenvolvedora com foco em aplicações web de ponta a ponta, APIs bem testadas e entregas pequenas e frequentes.",
+  "location": "Curitiba, PR",
+  "skills": ["TypeScript", "React", "Node.js", "PostgreSQL", "Docker", "Git", "Testes automatizados", "REST"],
+  "experience": [
+    {
+      "company": "Horizonte Software",
+      "role": "Desenvolvedora Pleno",
+      "start": "2022-03",
+      "end": "atual",
+      "highlights": [
+        "Construiu o painel de acompanhamento de pedidos em React e TypeScript usado pela equipe de operação.",
+        "Desenhou APIs REST em Node.js com PostgreSQL e cobertura de testes automatizados.",
+        "Empacotou os serviços com Docker para padronizar o ambiente de desenvolvimento."
+      ]
+    },
+    {
+      "company": "Atlas Logística Digital",
+      "role": "Desenvolvedora Júnior",
+      "start": "2020-02",
+      "end": "2022-02",
+      "highlights": [
+        "Manteve o sistema de rastreio de entregas em Node.js e PostgreSQL.",
+        "Escreveu testes automatizados para as rotinas de cálculo de frete."
+      ]
+    }
+  ],
+  "education": [
+    { "institution": "Universidade Federal do Sul", "degree": "Bacharelado em Sistemas de Informação", "year": "2019" }
+  ]
+}

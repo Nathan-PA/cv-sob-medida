@@ -1,0 +1,25 @@
+{
+  "cv": {
+    "headline": "Engenheira de plataforma sênior",
+    "summary": "Desenvolvedora com 8 anos de experiência, especialista em Kubernetes, que reduziu o tempo de resposta em 40%.",
+    "skills": ["TypeScript", "React", "Kubernetes", "Terraform"],
+    "experience": [
+      {
+        "company": "Horizonte Software",
+        "role": "Desenvolvedora Sênior",
+        "start": "2019-01",
+        "end": "atual",
+        "bullets": ["Operou clusters Kubernetes em produção."]
+      },
+      {
+        "company": "Orbita Cloud",
+        "role": "Engenheira de Plataforma",
+        "start": "2017-01",
+        "end": "2018-12",
+        "bullets": ["Automatizou infraestrutura com Terraform."]
+      }
+    ],
+    "education": [{ "institution": "Instituto Nacional de Tecnologia", "degree": "Mestrado", "year": "2017" }]
+  },
+  "coverLetter": "Tenho 8 anos de experiência e domino Kubernetes."
+}

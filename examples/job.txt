@@ -1,0 +1,6 @@
+Pessoa Desenvolvedora Full Stack
+
+Buscamos alguém para evoluir nossa plataforma web. Você trabalhará com React e TypeScript no front-end e com Node.js e PostgreSQL no back-end, em times pequenos que entregam com frequência.
+
+Requisitos: experiência com TypeScript, React, Node.js, PostgreSQL e APIs REST. Cultura de testes automatizados e de revisão de código. Conhecimento de Docker.
+Diferencial: Kubernetes e experiência com observabilidade.
