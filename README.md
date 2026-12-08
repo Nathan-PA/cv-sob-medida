@@ -1,5 +1,7 @@
 # CV sob medida
 
+[![CI](https://github.com/Nathan-PA/cv-sob-medida/actions/workflows/ci.yml/badge.svg)](https://github.com/Nathan-PA/cv-sob-medida/actions/workflows/ci.yml)
+
 Geração estruturada com LLM e suíte de evals. Você cola a descrição de uma vaga, informa o perfil de um candidato em JSON e recebe um currículo e uma carta de apresentação adaptados, como saída estruturada (schema zod), com travas que impedem o modelo de inventar experiência.
 
 O foco do projeto não é o currículo em si, e sim a técnica: como obter saída tipada de um LLM, como impor restrições de fidelidade e como medir isso com testes automatizados.
